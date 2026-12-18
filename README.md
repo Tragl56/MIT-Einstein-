@@ -3,6 +3,12 @@
 Plataforma de coordenação da jornada oncológica: **cada etapa do cuidado, conectada.** MVP para o MIT Hacking
 Medicine (trilha de Oncologia), só com **dados fictícios**.
 
+> **Escopo da demonstração:** o MVP é um protótipo para dados fictícios, sem
+> autenticação clínica ou integrações hospitalares de produção. A Lia usa regras
+> locais; o Gemini é opcional para transcrição de voz. Sugestões e hipóteses
+> exigem revisão humana e o aplicativo não substitui atendimento de urgência.
+> Não utilize o MVP com dados reais de pacientes.
+
 As regras do produto e as decisões de arquitetura estão em [CLAUDE.md](CLAUDE.md) e nas skills em
 `.claude/skills/oncoflow-*`.
 
